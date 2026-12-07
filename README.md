@@ -72,8 +72,11 @@
 ## Статистика
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sezzynqq&show_icons=true&hide_border=true&bg_color=00000000&title_color=6D5EF5&icon_color=6D5EF5&text_color=9a9aab&rank_icon=github" alt="Статистика GitHub" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sezzynqq&layout=compact&hide_border=true&bg_color=00000000&title_color=6D5EF5&text_color=9a9aab&langs_count=6" alt="Основные языки" height="165" />
+  <a href="https://github.com/sezzynqq/netlyfly/stargazers"><img src="https://img.shields.io/github/stars/sezzynqq/netlyfly?style=flat-square&color=6D5EF5&label=stars" alt="Звёзды" /></a>
+  <a href="https://github.com/sezzynqq/netlyfly/forks"><img src="https://img.shields.io/github/forks/sezzynqq/netlyfly?style=flat-square&color=303036&label=forks" alt="Форки" /></a>
+  <a href="https://github.com/sezzynqq/netlyfly/releases"><img src="https://img.shields.io/github/downloads/sezzynqq/netlyfly/total?style=flat-square&color=6D5EF5&label=downloads" alt="Скачивания" /></a>
+  <a href="https://github.com/sezzynqq/netlyfly/commits/main"><img src="https://img.shields.io/github/last-commit/sezzynqq/netlyfly?style=flat-square&color=303036&label=last%20commit" alt="Последний коммит" /></a>
+  <a href="https://github.com/sezzynqq/netlyfly/issues"><img src="https://img.shields.io/github/issues/sezzynqq/netlyfly?style=flat-square&color=303036&label=open%20issues" alt="Открытые задачи" /></a>
 </p>
 
 <a id="contact"></a>
