@@ -1,34 +1,53 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="sezzynq — Telegram, обход DPI и WARP" width="100%" />
+  <img src="./assets/banner.svg" alt="sezzynq — проекты для Windows" width="100%" />
 </p>
 
 <h1 align="center">sezzynq</h1>
 
 <p align="center">
-  <strong>Локальные сетевые инструменты для Windows.</strong><br />
-  Telegram без блокировок, обход DPI и понятная маршрутизация —<br />
-  в одном спокойном интерфейсе, без лишнего шума.
+  <strong>Делаю проекты для Windows — от сетевых утилит до оптимизации системы.</strong><br />
+  Обычный пользователь, который любит доводить вещи до удобного состояния:<br />
+  чтобы сеть работала, ПК не тормозил, а интерфейс не мешал.
 </p>
 
 <p align="center">
-  <a href="https://github.com/sezzynqq/netlyfly"><img src="https://img.shields.io/badge/Netlyfly-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82-6D5EF5?style=flat-square" alt="Netlyfly" /></a>
+  <a href="https://github.com/sezzynqq/netlyfly"><img src="https://img.shields.io/badge/Netlyfly-%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D1%8B%D0%B9%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82-6D5EF5?style=flat-square" alt="Netlyfly" /></a>
   <a href="https://github.com/sezzynqq/netlyfly/releases/latest"><img src="https://img.shields.io/github/v/release/sezzynqq/netlyfly?style=flat-square&color=303036&label=release" alt="Последний релиз" /></a>
   <img src="https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-303036?style=flat-square" alt="Windows 10 и 11, x64" />
   <img src="https://img.shields.io/badge/%D0%BB%D0%B8%D1%86%D0%B5%D0%BD%D0%B7%D0%B8%D1%8F-GPL--3.0-303036?style=flat-square" alt="Лицензия GPL-3.0" />
 </p>
 
 <p align="center">
-  <a href="#netlyfly">Проект</a> ·
+  <a href="#about">О себе</a> ·
+  <a href="#doing">Чем занимаюсь</a> ·
+  <a href="#netlyfly">Netlyfly</a> ·
   <a href="#stack">Стек</a> ·
-  <a href="#stats">Статистика</a> ·
   <a href="#contact">Связаться</a>
 </p>
 
 ---
 
+<a id="about"></a>
+
+## О себе
+
+Привет, я **sezzynq**. Собираю небольшие проекты для Windows — в основном те, которыми пользуюсь сам. Начиналось всё с желания починить пару неудобств у себя на компьютере, а дальше появился **Netlyfly** и другие эксперименты.
+
+Не студия и не команда — просто один человек, который делает нормальные инструменты и выкладывает их в открытый доступ.
+
+<a id="doing"></a>
+
+## Чем занимаюсь
+
+| Направление | Что это значит |
+| :--- | :--- |
+| **Сеть и обходы блокировок** | Telegram, DPI, WARP. Сейчас живёт в Netlyfly — главном проекте. |
+| **Оптимизация Windows** | Чистка системы, службы, параметры и настройки, чтобы ПК работал ровнее и тише. |
+| **Утилиты и эксперименты** | Мелкие инструменты и идеи, которые появляются по ходу — от автоматизации до интерфейсов. |
+
 <a id="netlyfly"></a>
 
-## Netlyfly
+## Главный проект — Netlyfly
 
 <p align="center">
   <a href="https://github.com/sezzynqq/netlyfly">
@@ -67,8 +86,6 @@
   <img src="https://img.shields.io/badge/Windows-303036?style=for-the-badge&logo=windows&logoColor=9a9aab" alt="Windows" />
 </p>
 
-<a id="stats"></a>
-
 ## Статистика
 
 <p align="center">
@@ -84,7 +101,7 @@
 ## Связаться
 
 <p align="center">
-  Открыт к вопросам и отчётам об ошибках — удобнее всего через issues в репозитории.
+  Открыт к вопросам, идеям и отчётам об ошибках — удобнее всего через issues в репозитории.
 </p>
 
 <p align="center">
@@ -93,5 +110,5 @@
 </p>
 
 <p align="center">
-  <sub>Netlyfly · Windows 10/11 x64 · GPL-3.0</sub>
+  <sub>Windows 10/11 x64 · проекты, утилиты и настройка системы</sub>
 </p>
